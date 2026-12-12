@@ -190,6 +190,15 @@
         chrome: https://chromewebstore.google.com/detail/enhancer-for-youtube/ponfpcnoihfmfllpaingbgckeeldkhle
         firefox: https://addons.mozilla.org/firefox/addon/enhancer-for-youtube/
         edge: https://microsoftedge.microsoft.com/addons/detail/enhancer-for-youtube%E2%84%A2/dlgfaleeejmphhnemjgiaekdbonkagkd
+    - name: TransposeAny
+      homepage: https://www.transposeany.com
+      description: >-
+        Practice tool for musicians on YouTube, Instagram Reels and the
+        Spotify web player — change key, slow down with pitch preserved,
+        live chord detection and loops that land on the beat. Free with no
+        account; audio is processed locally. Closed source.
+      stores:
+        chrome: https://chromewebstore.google.com/detail/kflcnmmlinpcnfklgmblgkhddfhkjmba
 
 - category: Developer Tools
   extensions:
