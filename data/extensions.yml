@@ -191,6 +191,15 @@
         firefox: https://addons.mozilla.org/firefox/addon/enhancer-for-youtube/
         edge: https://microsoftedge.microsoft.com/addons/detail/enhancer-for-youtube%E2%84%A2/dlgfaleeejmphhnemjgiaekdbonkagkd
 
+    - name: Errand for YouTube
+      homepage: https://somestay07.github.io/errand-for-youtube/
+      description: >-
+        Hides Shorts, the home feed and recommendations while keeping search
+        and subscriptions available. Can offer to close the tab after a video ends.
+      source: https://github.com/SomeStay07/errand-for-youtube
+      stores:
+        chrome: https://chromewebstore.google.com/detail/jhpaobkpbnidoaemnkojmkmnddoegdhg
+
 - category: Developer Tools
   extensions:
     - name: React Developer Tools
